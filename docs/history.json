@@ -1,13 +1,38 @@
 {
-  "updated_at": "2026-12-21T05:40:15.521599+00:00",
+  "updated_at": "2026-12-21T15:19:56.880654+00:00",
   "games": [
+    {
+      "epic_id": "b2472cbf4aba450cb3b11381e23636a8",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "title": "Mystery Game 7 - Holiday Sale 2026",
+      "description": "Mystery Game 7 - Holiday Sale 2026",
+      "image_url": "./assets/covers/e4b14d77fa5afbd38b93f4f1.jpg",
+      "store_url": "https://store.epicgames.com/it/p/[]",
+      "original_price": 0,
+      "discount_price": 0,
+      "currency_code": "EUR",
+      "currency_decimals": 2,
+      "fmt_original_price": "0",
+      "start_date": "2026-12-22T16:00:00+00:00",
+      "end_date": "2026-12-23T16:00:00+00:00",
+      "promotion_type": "upcoming",
+      "is_current": false,
+      "is_upcoming": true,
+      "is_mystery_game": true,
+      "is_dlc": false,
+      "offer_type": "OTHERS",
+      "publisher": "Epic Dev Test Account",
+      "promotion_key": "b2472cbf4aba450cb3b11381e23636a8|2026-12-22T16:00:00+00:00|2026-12-23T16:00:00+00:00",
+      "first_seen_at": "2026-12-21T15:19:56.880654+00:00",
+      "last_seen_at": "2026-12-21T15:19:56.880654+00:00"
+    },
     {
       "epic_id": "74af9838712c44f7a8c3fd70a42b8acb",
       "namespace": "d5241c76f178492ea1540fce45616757",
-      "title": "Mystery Game 6 - Holiday Sale 2026",
-      "description": "Mystery Game 6 - Holiday Sale 2026",
-      "image_url": "./assets/covers/e4b14d77fa5afbd38b93f4f1.jpg",
-      "store_url": "https://store.epicgames.com/it/p/[]",
+      "title": "Demonic Mahjong",
+      "description": "Demonic Mahjong",
+      "image_url": "./assets/covers/d19873a54ca2024fb37de578.png",
+      "store_url": "https://store.epicgames.com/it/p/demonic-mahjong-b2778d",
       "original_price": 0,
       "discount_price": 0,
       "currency_code": "EUR",
@@ -18,13 +43,13 @@
       "promotion_type": "upcoming",
       "is_current": false,
       "is_upcoming": true,
-      "is_mystery_game": true,
+      "is_mystery_game": false,
       "is_dlc": false,
       "offer_type": "OTHERS",
       "publisher": "Epic Dev Test Account",
       "promotion_key": "74af9838712c44f7a8c3fd70a42b8acb|2026-12-21T16:00:00+00:00|2026-12-22T16:00:00+00:00",
       "first_seen_at": "2026-12-20T17:22:21.136986+00:00",
-      "last_seen_at": "2026-12-21T05:40:15.521599+00:00"
+      "last_seen_at": "2026-12-21T15:19:56.880654+00:00"
     },
     {
       "epic_id": "81a75596086e4f83892d91474be74590",
@@ -49,7 +74,7 @@
       "publisher": "Epic Dev Test Account",
       "promotion_key": "81a75596086e4f83892d91474be74590|2026-12-20T16:00:00+00:00|2026-12-21T16:00:00+00:00",
       "first_seen_at": "2026-12-19T17:04:23.038306+00:00",
-      "last_seen_at": "2026-12-21T05:40:15.521599+00:00"
+      "last_seen_at": "2026-12-21T15:19:56.880654+00:00"
     },
     {
       "epic_id": "72467132b3e742c79481a79eaf6c9acc",
