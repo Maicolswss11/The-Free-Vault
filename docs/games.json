@@ -1,30 +1,6 @@
 {
-  "generated_at": "2026-12-21T15:19:56.880654+00:00",
+  "generated_at": "2026-12-22T00:35:26.421029+00:00",
   "current": [
-    {
-      "epic_id": "81a75596086e4f83892d91474be74590",
-      "namespace": "d5241c76f178492ea1540fce45616757",
-      "title": "Graveyard Keeper",
-      "description": "Graveyard Keeper",
-      "image_url": "./assets/covers/1cad5d4c1eb419c0759d7b7f.png",
-      "store_url": "https://store.epicgames.com/it/p/graveyard-keeper-fa5116",
-      "original_price": 0,
-      "discount_price": 0,
-      "currency_code": "EUR",
-      "currency_decimals": 2,
-      "fmt_original_price": "0",
-      "start_date": "2026-12-20T16:00:00+00:00",
-      "end_date": "2026-12-21T16:00:00+00:00",
-      "promotion_type": "current",
-      "is_current": true,
-      "is_upcoming": false,
-      "is_mystery_game": false,
-      "is_dlc": false,
-      "offer_type": "OTHERS",
-      "publisher": "Epic Dev Test Account"
-    }
-  ],
-  "upcoming": [
     {
       "epic_id": "74af9838712c44f7a8c3fd70a42b8acb",
       "namespace": "d5241c76f178492ea1540fce45616757",
@@ -39,14 +15,16 @@
       "fmt_original_price": "0",
       "start_date": "2026-12-21T16:00:00+00:00",
       "end_date": "2026-12-22T16:00:00+00:00",
-      "promotion_type": "upcoming",
-      "is_current": false,
-      "is_upcoming": true,
+      "promotion_type": "current",
+      "is_current": true,
+      "is_upcoming": false,
       "is_mystery_game": false,
       "is_dlc": false,
       "offer_type": "OTHERS",
       "publisher": "Epic Dev Test Account"
-    },
+    }
+  ],
+  "upcoming": [
     {
       "epic_id": "b2472cbf4aba450cb3b11381e23636a8",
       "namespace": "d5241c76f178492ea1540fce45616757",
